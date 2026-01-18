@@ -8,7 +8,6 @@ GoldLeaf is an Android personal finance management application designed to help 
 
 ###  User Authentication (Firebase)
 - Secure user sign-up and login using **Firebase Authentication**
-- Session-based access control
 - Logout functionality to safely end user sessions
 
 ---
